@@ -4733,7 +4733,7 @@
     "title": "Against all odds: NativePHP for mobile one year later",
     "speaker": "Simon Hamp",
     "summary": "Simon Hamp updates NativePHP for mobile a year on, covering bundle-size improvements, Android support, and continued work on shipping PHP-powered native apps.",
-    "youtube_url": "https://www.youtube.com/watch?v=cucIWpAenro&t=19603s"
+    "youtube_url": "https://www.youtube.com/watch?v=yx3rD656xo4"
   },
   {
     "year": 2026,
@@ -4765,7 +4765,7 @@
     "title": "Effective Code Reviews: What NOT to Do",
     "speaker": "Luke Kuzmish",
     "summary": "Luke Kuzmish argues for taking ego out of code review: standardize the process, automate linting, review your own PR first, and use Conventional Comments.",
-    "youtube_url": "https://www.youtube.com/watch?v=cucIWpAenro&t=23273s"
+    "youtube_url": "https://www.youtube.com/watch?v=1XN4RpvlC8g"
   },
   {
     "year": 2026,
@@ -4797,7 +4797,7 @@
     "title": "Laravel Update",
     "speaker": "Taylor Otwell",
     "summary": "Taylor Otwell's Day 1 keynote recaps Laravel 13 (PHP 8.3+, attributes, Reverb database driver, passkeys, AI SDK) and demos an AI agent fixing a Nightwatch-detected bug live.",
-    "youtube_url": "https://www.youtube.com/watch?v=cucIWpAenro&t=28703s"
+    "youtube_url": "https://www.youtube.com/watch?v=4QWtEHqaZZU"
   },
   {
     "year": 2026,
@@ -4837,7 +4837,7 @@
     "title": "Things you didn't know you could do in CSS",
     "speaker": "Leah Thompson",
     "summary": "Leah Thompson presents CSS techniques that many backend-focused Laravel developers have not used yet.",
-    "youtube_url": "https://www.youtube.com/watch?v=cucIWpAenro&t=8762s"
+    "youtube_url": "https://www.youtube.com/watch?v=xaH7HzR0nSM"
   },
   {
     "year": 2026,
@@ -4845,7 +4845,7 @@
     "title": "This shouldn't work",
     "speaker": "Shane Rosenthal",
     "summary": "Shane Rosenthal of NativePHP shows how the project now generates real native C and renders native iOS and Android UI elements.",
-    "youtube_url": "https://www.youtube.com/watch?v=YJmuKPk3d9M&t=7851s"
+    "youtube_url": "https://www.youtube.com/watch?v=3a0kM1q5csk"
   },
   {
     "year": 2026,
